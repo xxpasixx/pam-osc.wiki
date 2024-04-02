@@ -1,5 +1,7 @@
 The mapping for the XTouch1 looks the following:
-![mapping of xTouch1](https://github.com/xxpasixx/pam-osc/blob/v2/img/mappings/xTouch1.png)
+
+<img src="https://github.com/xxpasixx/pam-osc/blob/v2/img/mappings/xTouch.jpg" alt="image xTouch" style="width:200px;"/>
+<img src="https://github.com/xxpasixx/pam-osc/blob/v2/img/mappings/xTouch1Mapping.png" alt="mapping of xTouch1" style="width:200px;"/>
 
 The Encoder Wheel uses the current assigned attribute. You can Change the attribute by clicking on the Attribute Buttons
 
