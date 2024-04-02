@@ -1,6 +1,10 @@
 # [Home](https://github.com/xxpasixx/pam-osc/wiki)
 
 # [Setup](https://github.com/xxpasixx/pam-osc/wiki/Setup)
+* [How to Start](https://github.com/xxpasixx/pam-osc/wiki/Setup)
+* [Extend Feedback](https://github.com/xxpasixx/pam-osc/wiki/extend-feedback)
+* [Create own Module](https://github.com/xxpasixx/pam-osc/wiki/create-module)
+
 # [Error Handling](https://github.com/xxpasixx/pam-osc/wiki/Error-Handling)
 
 # [Mappings](https://github.com/xxpasixx/pam-osc/wiki/Mappings)
