@@ -11,4 +11,4 @@ This is a error you can ignore. It fails to create something, we don't need.
 
 # GrandMA3
 
-Make sure you have the Plugin correctly Imported
+Make sure you have the Plugin correctly Imported and the In & Out Configuration is right.
