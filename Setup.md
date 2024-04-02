@@ -40,10 +40,15 @@ If You have Multiple devices:
 
 ### 4. Configure IP
 
-Set the ip to the IP of your GrandMA. Make sure the IP is Session Master.
+Set the ip to the IP of your GrandMA in the Send field.
+
+Make sure the IP is Session Master.
+
+It also **must include** the Revice **Port **of MA**(:9003)**
+
 This should be the ip, not the Broadcast for example:
 
-Right: `127.0.0.1`
+Right: `127.0.0.1:9003`
 
 
 Wrong: `127.0.0.255`
