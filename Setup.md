@@ -92,7 +92,7 @@ In the End it schould look Simular to this:
 
 ![inAndOut](https://github.com/xxpasixx/pam-osc/blob/main/img/inAndOut.png)
 
-### 7. Create Plugin
+## 7. Create Plugin
 Open the Plugin Pool and create a new One.
 
 Insert a new Lua Component and Edit it.
@@ -117,3 +117,8 @@ If it is not working make sure:
 - You Start and hit play in OSC **before** you start GrandMA3
 - You have the right **Interface **in GrandMA3 selected
 - Your PC/IP is in a Session and is **Session Master**
+
+## Edit Mappings
+if you want to Edit the existing Mappings or create new once, check this out: [Create own Module](https://github.com/xxpasixx/pam-osc/wiki/create-module)
+
+or you can also [extend Feedback](https://github.com/xxpasixx/pam-osc/wiki/extend-feedback)
