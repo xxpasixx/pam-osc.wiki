@@ -1,3 +1,5 @@
+The Exact Midi name is: `xTouch1`
+
 The mapping for the XTouch1 looks the following:
 
 <img src="https://github.com/xxpasixx/pam-osc/blob/main/img/mappings/xTouch.jpg" alt="image xTouch" style="width:200px;"/>
