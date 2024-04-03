@@ -8,5 +8,5 @@
 # [Error Handling](https://github.com/xxpasixx/pam-osc/wiki/Error-Handling)
 
 # [Mappings](https://github.com/xxpasixx/pam-osc/wiki/Mappings)
-* [xTouch1](https://github.com/xxpasixx/pam-osc/wiki/XTouch1)
-* [xTouchCompact1](https://github.com/xxpasixx/pam-osc/wiki/XTouchCompact1)
+* [xTouch1 - Playback & Programming, MC Mode](https://github.com/xxpasixx/pam-osc/wiki/XTouch1)
+* [xTouchCompact1 ‐ Playback, Normal Mode](https://github.com/xxpasixx/pam-osc/wiki/XTouchCompact1)
