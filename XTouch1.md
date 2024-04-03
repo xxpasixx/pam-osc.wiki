@@ -1,5 +1,9 @@
 The Exact Midi name is: `xTouch1`
 
+It can be Uses for Playback and programming at the same Time.
+
+It uses the xTouch in the MC USB Midi Mode
+
 The mapping for the XTouch1 looks the following:
 
 <img src="https://github.com/xxpasixx/pam-osc/blob/main/img/mappings/xTouch.jpg" alt="image xTouch" style="width:200px;"/>
