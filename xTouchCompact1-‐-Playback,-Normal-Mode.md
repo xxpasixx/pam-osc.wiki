@@ -4,6 +4,10 @@ This is for Playback. It has everyting mapped to Executors / XKeys.
 
 It has a A and a B Page.
 
+It uses the normal Mode from the XTouch.
+
+You can download the configuration for the XTouch Software here: [https://github.com/xxpasixx/pam-osc/tree/main/mappings/xTouchCompact](https://github.com/xxpasixx/pam-osc/tree/main/mappings/xTouchCompact)
+
 
 The mapping for the XTouchCompact1 looks the following:
 
