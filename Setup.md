@@ -92,20 +92,20 @@ In the End it schould look Simular to this:
 
 ![inAndOut](https://github.com/xxpasixx/pam-osc/blob/main/img/inAndOut.png)
 
-## 7. Create Plugin
+## 7. Import Plugin
+Copy the plugin from the Repository to your local MA Folder (C:\ProgramData\MALightingTechnology\gma3_library\datapools\plugins)
+
 Open the Plugin Pool and create a new One.
 
-Insert a new Lua Component and Edit it.
+Import and select pam-osc.
 
-Paste everything from pam-OSC.lua into it
-
-Save & Close.
-
-Hit the Plugin to Start it.
+Hit the Plugin in the Plugin pool to Start it. If it runs, a small Bar will apear below the name.
 
 Now everything should work.
 
-To Disable the Plugin Hit it again.
+To Disable the Plugin hit it again.
+
+If it don't start on the first try, just hit it again.
 
 ## Errors
 It there are some Errors check this Page: [Error Handling](https://github.com/xxpasixx/pam-osc/wiki/Error-Handling)
