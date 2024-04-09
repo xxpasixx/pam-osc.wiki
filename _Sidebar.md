@@ -8,7 +8,7 @@
 # [Error Handling](https://github.com/xxpasixx/pam-osc/wiki/Error-Handling)
 * [LED's on xTouch going off](https://github.com/xxpasixx/pam-osc/wiki/LED's-on-xTouch-going-off)
 
-# [Mappings](https://github.com/xxpasixx/pam-osc/wiki/Mappings)
+# Mappings
 * [xTouch1 - Playback & Programming, MC Mode](https://github.com/xxpasixx/pam-osc/wiki/XTouch1-‐-Playback-&-Programming,-MC-Mode)
 * [xTouchCompact1 ‐ Playback, Normal Mode](https://github.com/xxpasixx/pam-osc/wiki/xTouchCompact1-‐-Playback,-Normal-Mode)
 * [mpx16-1 ‐ xKeys](https://github.com/xxpasixx/pam-osc/wiki/mpx16%E2%80%901--%E2%80%90-xKeys)
