@@ -6,6 +6,7 @@
 * [Create own Module](https://github.com/xxpasixx/pam-osc/wiki/create-module)
 
 # [Error Handling](https://github.com/xxpasixx/pam-osc/wiki/Error-Handling)
+* https://github.com/xxpasixx/pam-osc/wiki/LED's-on-xTouch-going-off
 
 # [Mappings](https://github.com/xxpasixx/pam-osc/wiki/Mappings)
 * [xTouch1 - Playback & Programming, MC Mode](https://github.com/xxpasixx/pam-osc/wiki/XTouch1-‐-Playback-&-Programming,-MC-Mode)
