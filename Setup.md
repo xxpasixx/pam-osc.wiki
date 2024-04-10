@@ -4,7 +4,7 @@ Please be aware, that it can be a little bit complex to get everything up and ru
 You can watch this Video: (Video not available yet)
 
 ## 1. Install Open Stag Control
-You can find it here: [http://openstagecontrol.ammd.net/](http://openstagecontrol.ammd.net/)
+You can find it here: [https://openstagecontrol.ammd.net/](https://openstagecontrol.ammd.net/)
 
 ## 2. Download Repository
 Download the Project here: [https://github.com/xxpasixx/pam-osc/releases](https://github.com/xxpasixx/pam-osc/releases)
