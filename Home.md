@@ -2,4 +2,10 @@
 
 Controll Grandma3 with Midi Decvices over Open Stage Control and a Plugin to get Feedback for Motorfaders, Button lights, Displays and many more.
 
-# This Wiki is for Version 1, that is not released yet.
+# How to Setup
+
+Check out this Video or use the written Tutorial:
+
+[How to Setup pam-osc](https://www.youtube.com/watch?v=rm8-bVbniBE)
+
+[Written tutorial](https://github.com/xxpasixx/pam-osc/wiki/Setup)
