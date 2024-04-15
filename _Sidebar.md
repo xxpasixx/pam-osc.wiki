@@ -4,6 +4,7 @@
 * [How to Start](https://github.com/xxpasixx/pam-osc/wiki/Setup)
 * [Extend Feedback](https://github.com/xxpasixx/pam-osc/wiki/extend-feedback)
 * [Create own Module](https://github.com/xxpasixx/pam-osc/wiki/create-module)
+* [Autostart](https://github.com/xxpasixx/pam-osc/wiki/Auto-Start)
 
 # [Error Handling](https://github.com/xxpasixx/pam-osc/wiki/Error-Handling)
 * [LED's on xTouch going off](https://github.com/xxpasixx/pam-osc/wiki/LED's-on-xTouch-going-off)
