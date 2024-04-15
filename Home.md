@@ -8,4 +8,10 @@ Check out this Video or use the written Tutorial:
 
 [How to Setup pam-osc](https://www.youtube.com/watch?v=rm8-bVbniBE)
 
-[Written tutorial](https://github.com/xxpasixx/pam-osc/wiki/Setup)
+[Written tutorial](https://github.com/xxpasixx/pam-osc/wiki/Setup
+
+# Errors
+
+If something is not working, check out the Error Page: [Error handling](https://github.com/xxpasixx/pam-osc/wiki/Error-Handling)
+
+or Check out the Discord ServeR: [https://discord.gg/DxZTZuYZ](https://discord.gg/DxZTZuYZ)
