@@ -8,7 +8,7 @@ Check out this Video or use the written Tutorial:
 
 [How to Setup pam-osc](https://www.youtube.com/watch?v=rm8-bVbniBE)
 
-[Written tutorial](https://github.com/xxpasixx/pam-osc/wiki/Setup
+[Written tutorial](https://github.com/xxpasixx/pam-osc/wiki/Setup)
 
 # Errors
 
