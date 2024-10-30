@@ -12,4 +12,5 @@
 # Mappings
 * [xTouch1 - Playback & Programming, MC Mode](https://github.com/xxpasixx/pam-osc/wiki/XTouch1-‐-Playback-&-Programming,-MC-Mode)
 * [xTouchCompact1 ‐ Playback, Normal Mode](https://github.com/xxpasixx/pam-osc/wiki/xTouchCompact1-‐-Playback,-Normal-Mode)
+* [xTouchCompactRltv1 ‐ Playback, Attribute Encoder](https://github.com/xxpasixx/pam-osc/wiki/xTouchCompactRltv1-%E2%80%90-Playback-&-Encoders)
 * [mpx16-1 ‐ xKeys](https://github.com/xxpasixx/pam-osc/wiki/mpx16%E2%80%901--%E2%80%90-xKeys)
