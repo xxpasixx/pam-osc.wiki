@@ -3,7 +3,7 @@
 # [Setup](https://github.com/xxpasixx/pam-osc/wiki/Setup)
 * [How to Start](https://github.com/xxpasixx/pam-osc/wiki/Setup)
 * [Extend Feedback](https://github.com/xxpasixx/pam-osc/wiki/extend-feedback)
-* [Create own Module](https://github.com/xxpasixx/pam-osc/wiki/create-module)
+* [Create own Module](https://github.com/xxpasixx/pam-osc/wiki/Create-your-own-Module)
 * [Autostart](https://github.com/xxpasixx/pam-osc/wiki/Auto-Start)
 
 # [Error Handling](https://github.com/xxpasixx/pam-osc/wiki/Error-Handling)
