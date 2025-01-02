@@ -14,3 +14,5 @@
 * [xTouchCompact1 ‐ Playback, Normal Mode](https://github.com/xxpasixx/pam-osc/wiki/xTouchCompact1-‐-Playback,-Normal-Mode)
 * [xTouchCompactRltv1 ‐ Playback, Attribute Encoder](https://github.com/xxpasixx/pam-osc/wiki/xTouchCompactRltv1-%E2%80%90-Playback-&-Encoders)
 * [mpx16-1 ‐ xKeys](https://github.com/xxpasixx/pam-osc/wiki/mpx16%E2%80%901--%E2%80%90-xKeys)
+* [Aki Apc Mini 1 - Playback](https://github.com/xxpasixx/pam-osc/wiki/Aki-APC-Mini-playback)
+* [Aki Apc Mini 2 - Programming](https://github.com/xxpasixx/pam-osc/wiki/Aki-APC-Mini-programming)
