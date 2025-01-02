@@ -93,6 +93,29 @@ Here you can mapp different LED Feedbacks. For the most cases you can leafe it w
 "buttonFeedbackMapper": "function(value) { if (value == 'On') { return 127;} if (value == 'Off'){ return 0;} return 0; }",
 ```
 
+You can also add it to every note to give a specific feedback for a button:
+
+```
+    "0": {
+      "exec": 301,
+      "buttonFeedbackMapper": "function(value) { if (value == 'On') { return 3;} if (value == 'Off'){ return 0;} return 0; }"
+    },
+```
+
+# Permannent Feedback
+
+If you want to have a Button lighitning up all the time you can add `permanentFeedback`.
+
+You can define the Midi value that will be send:
+
+```
+    "82": {
+      "quicKey": "ESC",
+      "minValue": 100,
+      "permanentFeedback": 127
+    },
+```
+
 # rltvControl
 ## For normal Executors
 If you have a rotary Encoder, that sends relative values, you can still assign them to a normal Executor fader.
